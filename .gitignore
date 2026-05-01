@@ -1,0 +1,17 @@
+# Environments
+.venv/
+env/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local Data (Optional: keep if you want users to see the synthetic CSV)
+# data/*.csv
+
+# Models
+models/*.pkl
+
+# OS files
+.DS_Store
